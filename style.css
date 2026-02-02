@@ -54,6 +54,7 @@ form button:hover, .recipe button:hover,.recipe-close-btn:hover{
 /* main SECTION */
 .recipe-container{
     text-align: center;
+    color: black;
     margin-top: 20px;
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
@@ -214,3 +215,4 @@ body::-webkit-scrollbar-track{
         margin-top: 20px;
     }
 }
+
